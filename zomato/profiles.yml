@@ -1,0 +1,26 @@
+aws_dbt_snowflake_project:
+  outputs:
+    dev:
+      account: YGNCVOQ-CB27946
+      database: AIRBNB
+      password: 12Godisgreat@12
+      role: ACCOUNTADMIN
+      schema: dbt_schema
+      threads: 1
+      type: snowflake
+      user: VINOOTA
+      warehouse: COMPUTE_WH
+  target: dev
+zomato:
+  outputs:
+    dev:
+      account: YGNCVOQ-CB27946
+      database: ZOMATO
+      password: 12Godisgreat@12
+      role: DBT_ROLE
+      schema: STAGING
+      threads: 8
+      type: snowflake
+      user: VINOOTA
+      warehouse: ZOMATO_WH
+  target: dev
